@@ -11,7 +11,7 @@
     "autoprefixer": "^10.4.22",
     "axios": "^1.13.2",
     "multer": "^2.0.2",
-    "next": "16.0.1",
+    "next": "16.0.10",
     "next-connect": "^1.0.0",
     "openai": "^6.9.1",
     "postcss": "^8.5.6",
