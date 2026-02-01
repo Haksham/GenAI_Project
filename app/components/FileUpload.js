@@ -76,7 +76,7 @@ export default function FileUpload({ onDataLoaded }) {
       <input
         id="excel-upload"
         type="file"
-        accept=".xlsx,.xls"
+        accept=".xlsx,.xls,.pdf" // allow PDF as well
         onChange={handleChange}
         style={{ display: "none" }}
         disabled={isUploading}

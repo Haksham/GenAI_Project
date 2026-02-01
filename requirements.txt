@@ -1,1 +1,3 @@
-# npm install axios react-dropzone xlsx multer next-connect tailwindcss postcss autoprefixer openai
+# npm install axios react-dropzone xlsx multer next-connect tailwindcss postcss autoprefixer openai pdf-parse node-xlsx
+
+# npm install pdf-parse tesseract.js
